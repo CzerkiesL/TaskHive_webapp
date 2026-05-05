@@ -1,73 +1,177 @@
-# React + TypeScript + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img src="https://raw.githubusercontent.com/Monsieur9Bre99/webapp/main/public/icon/logo_TaskHive.svg" 
+alt="TaskHive Logo" width="120"/>
 
-Currently, two official plugins are available:
+# TASKHIVE [FRONTEND]
+<em>Modern collaborative task management interface.</em>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<br>
 
-## React Compiler
+<img src="https://img.shields.io/github/last-commit/Monsieur9Bre99/webapp?style=flat&logo=git&logoColor=white&color=0080ff">
+<img src="https://img.shields.io/github/languages/top/Monsieur9Bre99/webapp?style=flat&color=0080ff">
+<img src="https://img.shields.io/github/languages/count/Monsieur9Bre99/webapp?style=flat&color=0080ff">
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<br>
 
-## Expanding the ESLint configuration
+**Frontend • SPA • Real-time Collaboration**
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+<br>
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+<img src="https://img.shields.io/badge/React-61DAFB.svg?style=flat&logo=react&logoColor=black">
+<img src="https://img.shields.io/badge/Vite-646CFF.svg?style=flat&logo=vite&logoColor=white">
+<img src="https://img.shields.io/badge/TypeScript-3178C6.svg?style=flat&logo=typescript&logoColor=white">
+<img src="https://img.shields.io/badge/PrimeReact-03C4E8.svg?style=flat">
+<img src="https://img.shields.io/badge/React_Hook_Form-EC5990.svg?style=flat">
+<img src="https://img.shields.io/badge/Yup-FF4B4B.svg?style=flat">
+<img src="https://img.shields.io/badge/Chart.js-FF6384.svg?style=flat">
+<img src="https://img.shields.io/badge/Docker-2496ED.svg?style=flat&logo=docker&logoColor=white">
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+</div>
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
+
+# ✨ Overview
+
+**TaskHive WebApp** is the frontend interface of the TaskHive platform.
+
+It provides a **modern collaborative environment** where teams can:
+
+- manage projects
+- organize tasks
+- collaborate in real time
+- track productivity
+
+The interface is built with **React + Vite** and designed with a modular component architecture.
+
+---
+
+# 🧩 Key Features
+
+### 📊 Project Dashboard
+Track project progress and team activity.
+
+### 📋 Kanban Task Board
+Drag-and-drop task management.
+
+### 🔔 Real-time Notifications
+Instant updates via WebSocket.
+
+### ⚙️ Project Settings
+Manage members, permissions and task categories.
+
+### 👤 User Dashboard
+Access personal tasks and notifications.
+
+---
+
+# ⚙️ Tech Stack
+
+| Category | Technology |
+|------|------|
+Framework | React
+Bundler | Vite
+Language | TypeScript
+UI Library | PrimeReact
+Forms | React Hook Form + Yup
+Charts | Chart.js
+State | Context / Store
+API | Axios
+
+---
+
+# 📁 Project Structure
+
+```bash
+webApp
+│
+├── public
+│
+└── src
+    ├── components
+    ├── pages
+    ├── hooks
+    ├── context
+    ├── store
+    ├── service
+    └── utils
+````
+
+---
+
+# 🚀 Getting Started
+
+## Prerequisites
+
+* Node.js ≥ 22
+* npm
+
+---
+
+## Installation
+
+```bash
+git clone https://github.com/Monsieur9Bre99/webapp.git
+cd webapp
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Development Server
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run dev
 ```
+
+Application runs on:
+
+```
+http://localhost:5173
+```
+
+---
+
+## Production Build
+
+```bash
+npm run build
+```
+
+---
+
+# 🔗 Backend API
+
+The frontend communicates with:
+
+```
+TaskHive API
+```
+
+Base URL example:
+
+```
+http://localhost/api
+```
+
+---
+
+# 📌 Roadmap
+
+* Mobile responsive improvements
+* Accessibility improvements
+* Performance optimizations
+* UI animations
+* Dark mode
+
+---
+
+# 🤝 Contributing
+
+Pull requests are welcome.
+
+---
+
+# 📜 License
+
+MIT License
